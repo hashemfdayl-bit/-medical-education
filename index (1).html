@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b66">
+<title>Medical Education | Learn Medicine</title>
+<style>
+:root{--navy:#123b66;--blue:#1976b9;--sky:#eaf4fb;--ink:#183047;--muted:#63778b;--line:#dce7ef;--white:#fff;--bg:#f6f9fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Arabic",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.top{background:var(--navy);color:#fff;padding:10px 5%;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:19px}.logo{width:42px;height:42px;border-radius:13px;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-size:25px}
+.links{display:flex;gap:22px;color:#4e6478;font-size:14px}.actions{display:flex;gap:9px;align-items:center}button,.btn{border:0;border-radius:10px;padding:10px 15px;font-weight:700;cursor:pointer;font-size:14px}.primary{background:var(--blue);color:#fff}.secondary{background:var(--sky);color:var(--navy)}
+main{max-width:1120px;margin:auto;padding:30px 22px 60px}.hero{background:linear-gradient(120deg,#123b66,#1976b9);color:#fff;border-radius:22px;padding:42px;display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center;overflow:hidden}
+.eyebrow{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:#c9e7fa;font-weight:700}.hero h1{font-size:clamp(32px,5vw,49px);line-height:1.12;margin:13px 0}.hero p{color:#e0eef8;max-width:590px;margin:0 0 22px}.hero-art{display:grid;place-items:center;min-height:190px}.medical-mark{width:190px;height:190px;border:1px solid #ffffff55;border-radius:50%;display:grid;place-items:center;font-size:100px;background:#ffffff12;box-shadow:0 0 0 18px #ffffff09}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:34px 0 16px}.section-head h2{margin:0;color:var(--navy);font-size:23px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.search{width:min(300px,100%);border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:#fff;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 25px #18304712}.subject-icon{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:23px}.card h3{margin:13px 0 3px;color:var(--navy);font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.card .small{display:inline-block;margin-top:13px;color:var(--blue);font-size:13px;font-weight:700}
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}.feature{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}.feature h3{margin:0 0 6px;color:var(--navy)}.feature p{margin:0;color:var(--muted);font-size:14px}
+footer{background:#102f50;color:#dceaf5;padding:25px 22px;text-align:center;font-size:13px}footer strong{color:#fff}
+[dir=rtl] .links{direction:rtl}[dir=rtl] .section-head{direction:rtl}[dir=rtl] .hero{text-align:right}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:28px}.hero-art{min-height:125px}.medical-mark{width:125px;height:125px;font-size:68px}.grid{grid-template-columns:repeat(2,1fr)}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}}
+@media(max-width:480px){.grid,.feature-row{grid-template-columns:1fr}.top{font-size:11px}.nav{padding:12px 16px}main{padding:20px 15px 45px}.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="top"><span id="topline">A learning space for future doctors</span><span>Evidence-based • Student-focused</span></div>
+<header><div class="nav">
+<a class="brand" href="#"><span class="logo">✚</span><span>Medical Education</span></a>
+<nav class="links"><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a><a href="#subjects" data-en="Subjects" data-ar="المواد">Subjects</a><a href="#resources" data-en="Resources" data-ar="المصادر">Resources</a></nav>
+<div class="actions"><button class="secondary" id="langBtn" type="button">العربية</button></div>
+</div></header>
+<main id="home">
+<section class="hero">
+<div><div class="eyebrow" id="eyebrow">YOUR MEDICAL LEARNING HUB</div>
+<h1 id="heroTitle">Build your medical knowledge.<br>One concept at a time.</h1>
+<p id="heroText">A focused learning platform for medical students, bringing core subjects, study resources and practice together in one place.</p>
+<a class="btn" style="display:inline-block;background:#fff;color:#123b66" href="#subjects" id="explore">Explore subjects</a></div>
+<div class="hero-art"><div class="medical-mark">⚕</div></div>
+</section>
+<div class="section-head" id="subjects"><div><h2 id="subjectsTitle">Core Medical Subjects</h2><p id="subjectsSub">Start with a subject and build a strong foundation.</p></div><input class="search" id="search" type="search" placeholder="Search subjects..."></div>
+<section class="grid" id="subjectGrid">
+<article class="card" data-key="anatomy"><div class="subject-icon">🦴</div><h3 data-en="Anatomy" data-ar="علم التشريح">Anatomy</h3><p data-en="Structure of the human body." data-ar="دراسة تركيب جسم الإنسان.">Structure of the human body.</p><span class="small" data-en="Explore subject →" data-ar="استكشف المادة ←">Explore subject →</span></article>
+<article class="card" data-key="histology"><div class="subject-icon">🔬</div><h3 data-en="Histology" data-ar="علم الأنسجة">Histology</h3><p data-en="Cells, tissues and microscopic structure." data-ar="الخلايا والأنسجة والتركيب المجهري.">Cells, tissues and microscopic structure.</p><span class="small" data-en="Explore subject →" data-ar="استكشف المادة ←">Explore subject →</span></article>
+<article class="card" data-key="embryology"><div class="subject-icon">🧬</div><h3 data-en="Embryology" data-ar="علم الأجنة">Embryology</h3><p data-en="Human development from fertilization." data-ar="تطور الإنسان منذ الإخصاب.">Human development from fertilization.</p><span class="small" data-en="Explore subject →" data-ar="استكشف المادة ←">Explore subject →</span></article>
+<article class="card" data-key="biochemistry"><div class="subject-icon">⚗️</div><h3 data-en="Biochemistry" data-ar="الكيمياء الحيوية">Biochemistry</h3><p data-en="The chemistry of living systems." data-ar="كيمياء العمليات الحيوية في الجسم.">The chemistry of living systems.</p><span class="small" data-en="Explore subject →" data-ar="استكشف المادة ←">Explore subject →</span></article>
+<article class="card" data-key="physiology"><div class="subject-icon">❤️</div><h3 data-en="Physiology" data-ar="علم وظائف الأعضاء">Physiology</h3><p data-en="How the human body works." data-ar="كيفية عمل أجهزة الجسم ووظائفها.">How the human body works.</p><span class="small" data-en="Explore subject →" data-ar="استكشف المادة ←">Explore subject →</span></article>
+<article class="card" data-key="pathology"><div class="subject-icon">🧫</div><h3 data-en="Pathology" data-ar="علم الأمراض">Pathology</h3><p data-en="Mechanisms and effects of disease." data-ar="آليات الأمراض وتأثيراتها.">Mechanisms and effects of disease.</p><span class="small" data-en="Explore subject →" data-ar="استكشف المادة ←">Explore subject →</span></article>
+</section>
+<div class="section-head" id="resources"><div><h2 id="resourcesTitle">Learning Resources</h2><p id="resourcesSub">Tools to support active learning and revision.</p></div></div>
+<section class="feature-row">
+<div class="feature"><h3 id="quizTitle">✍️ Practice & Quizzes</h3><p id="quizText">Question banks and interactive self-assessment will be added in the next development stage.</p></div>
+<div class="feature"><h3 id="atlasTitle">🩻 Medical Atlas</h3><p id="atlasText">A curated learning space for anatomical, histological and clinical images will be developed.</p></div>
+</section>
+</main>
+<footer><strong>Medical Education</strong><br><span id="footerText">An educational project for medical students. Learning content is for study purposes.</span><br>© <span id="year"></span> Medical Education</footer>
+<script>
+const copy={
+en:{top:"A learning space for future doctors",eyebrow:"YOUR MEDICAL LEARNING HUB",heroTitle:"Build your medical knowledge.<br>One concept at a time.",heroText:"A focused learning platform for medical students, bringing core subjects, study resources and practice together in one place.",explore:"Explore subjects",subjectsTitle:"Core Medical Subjects",subjectsSub:"Start with a subject and build a strong foundation.",search:"Search subjects...",resourcesTitle:"Learning Resources",resourcesSub:"Tools to support active learning and revision.",quizTitle:"✍️ Practice & Quizzes",quizText:"Question banks and interactive self-assessment will be added in the next development stage.",atlasTitle:"🩻 Medical Atlas",atlasText:"A curated learning space for anatomical, histological and clinical images will be developed.",footerText:"An educational project for medical students. Learning content is for study purposes."},
+ar:{top:"مساحة تعليمية لإعداد أطباء المستقبل",eyebrow:"منصتك للتعلم الطبي",heroTitle:"ابنِ معرفتك الطبية.<br>مفهوماً بعد مفهوم.",heroText:"منصة تعليمية مخصصة لطلاب الطب، تجمع المواد الأساسية والمصادر الدراسية والتدريب في مكان واحد.",explore:"استكشف المواد",subjectsTitle:"المواد الطبية الأساسية",subjectsSub:"اختر مادة وابدأ ببناء أساس علمي قوي.",search:"ابحث عن مادة...",resourcesTitle:"المصادر التعليمية",resourcesSub:"أدوات تدعم التعلم النشط والمراجعة.",quizTitle:"✍️ التدريب والاختبارات",quizText:"ستُضاف بنوك الأسئلة والاختبارات التفاعلية في مرحلة التطوير التالية.",atlasTitle:"🩻 الأطلس الطبي",atlasText:"سيُطوّر قسم للصور التشريحية والنسيجية والسريرية المختارة للتعلم.",footerText:"مشروع تعليمي لطلاب الطب. المحتوى التعليمي مخصص لأغراض الدراسة."}
+};
+let lang="en";
+function setLang(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==="ar"?"rtl":"ltr";document.getElementById("langBtn").textContent=next==="en"?"العربية":"English";Object.keys(copy[next]).forEach(id=>{let el=document.getElementById(id);if(el){if(id==="heroTitle")el.innerHTML=copy[next][id];else el.textContent=copy[next][id]}});document.querySelectorAll("[data-en]").forEach(el=>el.textContent=el.dataset[next]);}
+document.getElementById("langBtn").addEventListener("click",()=>setLang(lang==="en"?"ar":"en"));
+document.getElementById("search").addEventListener("input",e=>{let q=e.target.value.toLowerCase();document.querySelectorAll("#subjectGrid .card").forEach(card=>{card.style.display=card.textContent.toLowerCase().includes(q)?"":"none"})});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
